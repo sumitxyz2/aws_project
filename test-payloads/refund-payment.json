@@ -1,0 +1,8 @@
+{
+  "transaction_type": "refund",
+  "amount": 49.99,
+  "currency": "USD",
+  "customer_email": "refund@example.com",
+  "customer_id": "cust_refund_789"
+}
+

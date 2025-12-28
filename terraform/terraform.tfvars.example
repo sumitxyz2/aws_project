@@ -1,0 +1,38 @@
+# Example Terraform Variables
+# Copy this file to terraform.tfvars and update with your values
+
+aws_region  = "us-east-1"
+environment = "dev"
+project_name = "payment-notification"
+
+# Email addresses to receive payment notifications
+# You will need to confirm these subscriptions via email
+email_subscriptions = [
+  "your-email@example.com",
+  "team@example.com"
+]
+
+# SMS phone numbers in E.164 format (+country_code+phone_number)
+# Optional - comment out if not using SMS
+sms_subscriptions = [
+  # "+12345678901"
+]
+
+# Lambda configuration
+lambda_runtime     = "python3.11"
+lambda_timeout     = 30
+lambda_memory_size = 256
+
+# CloudWatch Logs retention
+log_retention_days = 7
+
+# Enable Dead Letter Queue for failed events
+enable_dlq = true
+
+# Additional custom tags
+tags = {
+  Team       = "DevOps"
+  CostCenter = "Engineering"
+  Owner      = "YourName"
+}
+

@@ -1,0 +1,8 @@
+{
+  "transaction_type": "capture",
+  "amount": 2499.99,
+  "currency": "USD",
+  "customer_email": "bigspender@example.com",
+  "customer_id": "cust_vip_001"
+}
+

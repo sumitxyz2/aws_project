@@ -1,0 +1,8 @@
+{
+  "transaction_type": "authorize",
+  "amount": 99.99,
+  "currency": "USD",
+  "customer_email": "customer@example.com",
+  "customer_id": "cust_12345"
+}
+
